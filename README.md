@@ -14,10 +14,11 @@ Eres un rescatista: recorres zonas afectadas, reúnes suministros, esquivas o en
 
 ## Antes de empezar: lee esto
 
-> **No uses "Code → Download ZIP".**
-> Los modelos, texturas, música y fuentes (unos 470 MB) se guardan con **Git LFS**. El ZIP de GitHub no los incluye: trae archivos de texto vacíos en su lugar y el juego se abre incompleto, sin personajes ni escenarios.
+> **¿Solo quieres jugar?** No necesitas Unity: descarga el juego ya compilado desde su página de itch.io o juégalo ahí mismo en el navegador.
 >
-> Sigue los pasos de abajo: con **GitHub Desktop** o con **Git + Git LFS**.
+> **¿Quieres abrir el proyecto en Unity?** Los modelos, texturas, música y fuentes (unos 100 MB) se guardan con **Git LFS**. El repositorio está configurado para que **Code → Download ZIP** los incluya, así que esa es la forma más simple. Para comprobar que llegaron bien, la carpeta descomprimida debe pesar unos 100 MB (si pesa menos de 50 MB, faltan archivos) y `Assets/Externos/Fuentes/Barlow-Medium.ttf` debe pesar 104 KB.
+>
+> Si vas a subir cambios, usa **GitHub Desktop** o **Git + Git LFS** (pasos de abajo).
 
 ---
 
@@ -38,7 +39,7 @@ Eres un rescatista: recorres zonas afectadas, reúnes suministros, esquivas o en
 
 1. En la página del repositorio, pulsa **Code → Open with GitHub Desktop**.
 2. Elige una carpeta **con una ruta corta**, por ejemplo `C:\Proyectos`.
-3. Pulsa **Clone** y espera a que termine. Son unos 470 MB.
+3. Pulsa **Clone** y espera a que termine. Son unos 100 MB.
 
 ### Opción B: Git desde la terminal
 
